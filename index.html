@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portafolio estudiantil de Samuel Emilio Lara, estudiante de Informática Básica en constante aprendizaje, con interés en HTML, CSS3 y JavaScript.">
+    <meta name="keywords" content="Samuel Emilio Lara, estudiante de informática, Informática Básica, HTML5, CSS3, JavaScript, Bootstrap, portafolio estudiantil">
+    <meta name="author" content="Samuel Emilio Lara">
+    <meta name="theme-color" content="#8a4356" id="themeColorMeta">
+
+    <title>Samuel Emilio Lara | Estudiante de Informática Básica</title>
+
+    <!-- Bootstrap 5.3.3 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    >
+
+    <!-- Font Awesome 6.5.1 -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        referrerpolicy="no-referrer"
+    >
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#contenido-principal">
+        Saltar al contenido principal
+    </a>
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow" aria-label="Navegación principal">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio" aria-label="Samuel Emilio Lara, ir al inicio">
+                <i class="fas fa-graduation-cap me-2" aria-hidden="true"></i>
+                Samuel Lara
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContenido"
+                aria-controls="navbarContenido"
+                aria-expanded="false"
+                aria-label="Abrir o cerrar el menú de navegación"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContenido">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">Experiencia</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+
+                        <button
+                            id="themeToggle"
+                            class="btn btn-outline-light theme-toggle"
+                            type="button"
+                            aria-label="Activar modo oscuro"
+                            aria-pressed="false"
+                            title="Activar modo oscuro"
+                        >
+                            <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+
+                            <span class="visually-hidden" id="themeToggleText">
+                                Activar modo oscuro
+                            </span>
+                        </button>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main id="contenido-principal">
+
+        <!-- INICIO / PRESENTACIÓN -->
+        <header
+            id="inicio"
+            class="hero-section vh-100 d-flex align-items-center text-center text-white"
+            aria-label="Presentación de Samuel Emilio Lara"
+        >
+
+            <div class="container hero-content">
+
+                <!-- IMAGEN PERSONAL -->
+                <img
+                    src="img 5.5.jpeg"
+                    alt="Imagen de presentación de Samuel Emilio Lara"
+                    class="hero-avatar img-fluid rounded-circle mb-4"
+                    width="190"
+                    height="190"
+                    fetchpriority="high"
+                >
+
+                <p class="hero-eyebrow mb-2">
+                    PORTAFOLIO ESTUDIANTIL
+                </p>
+
+                <h1 class="display-3 fw-bold fade-in-up">
+                    Samuel Emilio Lara
+                </h1>
+
+                <p class="hero-role h3 mb-3">
+                    Estudiante de Informática Básica
+                </p>
+
+                <p class="lead mx-auto hero-description">
+                    Estoy construyendo mis conocimientos en tecnología paso a paso.
+                    Me interesa el desarrollo web, la creatividad digital y aprender
+                    nuevas herramientas para convertir ideas en proyectos. 🚀
+                </p>
+
+                <div class="hero-actions mt-4">
+
+                    <a href="#proyectos" class="btn btn-light btn-lg me-sm-2 mb-2">
+
+                        <i class="fas fa-folder-open me-2" aria-hidden="true"></i>
+                        Ver mis prácticas
+
+                    </a>
+
+                    <a href="#contacto" class="btn btn-outline-light btn-lg mb-2">
+
+                        <i class="fas fa-envelope me-2" aria-hidden="true"></i>
+                        Contactarme
+
+                    </a>
+
+                </div>
+
+                <p class="hero-note mt-3 mb-0">
+                    <i class="fas fa-book-open me-2" aria-hidden="true"></i>
+                    Aprendiendo hoy, mejorando cada día.
+                </p>
+
+            </div>
+
+        </header>
+
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi" class="py-5" aria-labelledby="titulo-sobre-mi">
+
+            <div class="container">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-8 text-center">
+
+                        <h2 id="titulo-sobre-mi" class="section-title mb-4">
+
+                            <i class="fas fa-user-graduate text-primary me-2" aria-hidden="true"></i>
+                            Sobre mí
+
+                        </h2>
+
+                        <p class="lead">
+                            ¡Hola! Soy Samuel Emilio Lara, estudiante de Informática Básica.
+                            Actualmente estoy desarrollando mis habilidades digitales y
+                            aprendiendo los fundamentos de la tecnología, el manejo de
+                            herramientas informáticas y la creación de páginas web.
+                        </p>
+
+                        <p>
+                            Me considero una persona curiosa, responsable y con deseos de
+                            superación. Estoy en constante aprendizaje: practico, investigo,
+                            cometo errores y busco soluciones para mejorar. Me llama especialmente
+                            la atención el área Frontend y quiero seguir profundizando en HTML5,
+                            CSS3 y JavaScript. Cada actividad representa una oportunidad para
+                            adquirir experiencia y crecer. 📸
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CARACTERÍSTICAS PERSONALES -->
+                <div class="row mt-5 g-4">
+
+                    <div class="col-md-4">
+
+                        <article class="about-card h-100 p-4 text-center">
+
+                            <i class="fas fa-laptop-code fa-3x text-primary mb-3" aria-hidden="true"></i>
+
+                            <h3 class="h5 fw-bold">
+                                Aprendizaje tecnológico
+                            </h3>
+
+                            <p class="mb-0">
+                                Desarrollo conocimientos de informática, manejo de herramientas
+                                digitales y fundamentos de programación y diseño web.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="about-card h-100 p-4 text-center">
+
+                            <i class="fas fa-users fa-3x text-primary mb-3" aria-hidden="true"></i>
+
+                            <h3 class="h5 fw-bold">
+                                Trabajo en equipo
+                            </h3>
+
+                            <p class="mb-0">
+                                Valoro escuchar ideas, colaborar con mis compañeros,
+                                compartir conocimientos y aprender de otras personas.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="about-card h-100 p-4 text-center">
+
+                            <i class="fas fa-bullseye fa-3x text-primary mb-3" aria-hidden="true"></i>
+
+                            <h3 class="h5 fw-bold">
+                                Metas y crecimiento
+                            </h3>
+
+                            <p class="mb-0">
+                                Mi objetivo es fortalecer mis bases, ganar experiencia práctica
+                                y avanzar progresivamente hacia el desarrollo Frontend.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- CONOCIMIENTOS EN FORMACIÓN -->
+                <div class="row justify-content-center mt-5">
+
+                    <div class="col-lg-10">
+
+                        <h3 class="h4 text-center mb-2">
+
+                            <i class="fas fa-code text-primary me-2" aria-hidden="true"></i>
+                            Conocimientos que estoy desarrollando
+
+                        </h3>
+
+                        <p class="text-center section-description mb-4">
+                            Tecnologías y herramientas que estoy aprendiendo y practicando.
+                        </p>
+
+                        <div class="row g-3 text-center">
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="skill-item h-100 p-3">
+
+                                    <i class="fab fa-html5 fa-2x mb-2" aria-hidden="true"></i>
+
+                                    <h4 class="h6 mb-1">HTML5</h4>
+
+                                    <span class="skill-level">
+                                        Fundamentos
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="skill-item h-100 p-3">
+
+                                    <i class="fab fa-css3-alt fa-2x mb-2" aria-hidden="true"></i>
+
+                                    <h4 class="h6 mb-1">CSS3</h4>
+
+                                    <span class="skill-level">
+                                        En aprendizaje
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="skill-item h-100 p-3">
+
+                                    <i class="fab fa-js fa-2x mb-2" aria-hidden="true"></i>
+
+                                    <h4 class="h6 mb-1">JavaScript</h4>
+
+                                    <span class="skill-level">
+                                        Nivel inicial
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="skill-item h-100 p-3">
+
+                                    <i class="fab fa-bootstrap fa-2x mb-2" aria-hidden="true"></i>
+
+                                    <h4 class="h6 mb-1">Bootstrap</h4>
+
+                                    <span class="skill-level">
+                                        Práctica básica
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS DE DESARROLLO WEB -->
+        <section
+            id="proyectos"
+            class="py-5 bg-light"
+            aria-labelledby="titulo-proyectos"
+        >
+
+            <div class="container">
+
+                <h2 id="titulo-proyectos" class="section-title text-center mb-3">
+
+                    <i class="fas fa-diagram-project text-primary me-2" aria-hidden="true"></i>
+                    Proyectos de desarrollo web
+
+                </h2>
+
+                <p class="text-center section-description mb-5">
+                    Prácticas académicas donde aplico los conocimientos adquiridos
+                    sobre diseño y desarrollo de páginas web.
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- PROYECTO 1: MI PRIMERA PÁGINA WEB PERSONAL -->
+                    <div class="col-md-6">
+
+                        <article class="card project-card h-100">
+
+                            <!-- IMAGEN DEL PROYECTO 1 -->
+                            <img
+                                src="mifirstpage.jpg"
+                                class="card-img-top project-image"
+                                alt="Imagen relacionada con el diseño de una página web personal"
+                                loading="lazy"
+                            >
+
+                            <div class="card-body d-flex flex-column">
+
+                                <span class="project-type mb-2">
+                                    Práctica de desarrollo web
+                                </span>
+
+                                <h3 class="card-title h5 fw-bold">
+                                    Mi primera página web personal
+                                </h3>
+
+                                <p class="card-text">
+                                    Este proyecto consiste en la creación de una página web personal
+                                    donde se presenta información básica sobre el estudiante, sus
+                                    habilidades, intereses y conocimientos. Su objetivo es poner en
+                                    práctica los fundamentos de HTML y CSS para organizar el contenido,
+                                    agregar colores e imágenes y diseñar una página sencilla y agradable.
+                                </p>
+
+                                <div class="mb-3">
+
+                                    <span class="badge bg-primary">
+                                        HTML5
+                                    </span>
+
+                                    <span class="badge bg-primary">
+                                        CSS3
+                                    </span>
+
+                                </div>
+
+                                <a
+                                    href="#contacto"
+                                    class="btn btn-primary mt-auto"
+                                    aria-label="Consultar sobre el proyecto Mi primera página web personal"
+                                >
+
+                                    <i class="fas fa-info-circle me-2" aria-hidden="true"></i>
+                                    Consultar proyecto
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- PROYECTO 2: PÁGINA WEB INFORMATIVA ESCOLAR -->
+                    <div class="col-md-6">
+
+                        <article class="card project-card h-100">
+
+                            <!-- IMAGEN DEL PROYECTO 2 -->
+                            <img
+                                src="creaciondepaginaescolar.jpg"
+                                class="card-img-top project-image"
+                                alt="Imagen relacionada con el diseño de una página web educativa"
+                                loading="lazy"
+                            >
+
+                            <div class="card-body d-flex flex-column">
+
+                                <span class="project-type mb-2">
+                                    Práctica de diseño web
+                                </span>
+
+                                <h3 class="card-title h5 fw-bold">
+                                    Página web informativa escolar
+                                </h3>
+
+                                <p class="card-text">
+                                    Este proyecto consiste en desarrollar una página web informativa
+                                    sobre una asignatura escolar. Incluye un título principal, una
+                                    descripción, imágenes y diferentes apartados para presentar los
+                                    contenidos de manera organizada. Permite practicar la estructura
+                                    de HTML, los estilos CSS y el diseño adaptable utilizando Bootstrap.
+                                </p>
+
+                                <div class="mb-3">
+
+                                    <span class="badge bg-primary">
+                                        HTML5
+                                    </span>
+
+                                    <span class="badge bg-primary">
+                                        CSS3
+                                    </span>
+
+                                    <span class="badge bg-secondary">
+                                        Bootstrap
+                                    </span>
+
+                                </div>
+
+                                <a
+                                    href="#contacto"
+                                    class="btn btn-primary mt-auto"
+                                    aria-label="Consultar sobre el proyecto Página web informativa escolar"
+                                >
+
+                                    <i class="fas fa-info-circle me-2" aria-hidden="true"></i>
+                                    Consultar proyecto
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCIA Y FORMACIÓN PRÁCTICA -->
+        <section
+            id="experiencia"
+            class="py-5"
+            aria-labelledby="titulo-experiencia"
+        >
+
+            <div class="container">
+
+                <h2 id="titulo-experiencia" class="section-title text-center mb-3">
+
+                    <i class="fas fa-briefcase text-primary me-2" aria-hidden="true"></i>
+                    Experiencia y formación práctica
+
+                </h2>
+
+                <p class="text-center section-description mb-5">
+                    Mi recorrido está enfocado en la formación académica, la práctica y la
+                    adquisición de experiencia en un entorno de trabajo.
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- PASANTÍA -->
+                    <div class="col-md-4">
+
+                        <article class="card experience-card h-100">
+
+                            <div class="card-body text-center p-4">
+
+                                <span class="experience-status">
+                                    En curso
+                                </span>
+
+                                <i class="fas fa-building fa-3x text-primary mb-3 d-block" aria-hidden="true"></i>
+
+                                <h3 class="h5 fw-bold">
+                                    Pasante de Informática
+                                </h3>
+
+                                <h4 class="h6 text-primary">
+                                    Pasantía formativa · Área de Informática
+                                </h4>
+
+                                <p class="experience-date">
+                                    2026 – Actualidad
+                                </p>
+
+                                <p class="card-text">
+                                    Participo en una pasantía para conocer el ambiente laboral,
+                                    apoyar en tareas informáticas básicas, familiarizarme con
+                                    herramientas digitales y poner en práctica los conocimientos
+                                    adquiridos durante mi formación.
+                                </p>
+
+                                <p class="small mb-0">
+                                    <strong>Enfoque:</strong> responsabilidad, organización,
+                                    soporte básico y aprendizaje mediante tareas supervisadas.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- FORMACIÓN ACADÉMICA -->
+                    <div class="col-md-4">
+
+                        <article class="card experience-card h-100">
+
+                            <div class="card-body text-center p-4">
+
+                                <i class="fas fa-school fa-3x text-primary mb-3 d-block" aria-hidden="true"></i>
+
+                                <h3 class="h5 fw-bold">
+                                    Estudiante de Informática Básica
+                                </h3>
+
+                                <h4 class="h6 text-primary">
+                                    Formación académica
+                                </h4>
+
+                                <p class="experience-date">
+                                    En formación
+                                </p>
+
+                                <p class="card-text">
+                                    Aprendo fundamentos de computación, manejo de archivos,
+                                    herramientas ofimáticas, navegación responsable y conceptos
+                                    iniciales de programación y desarrollo web.
+                                </p>
+
+                                <p class="small mb-0">
+                                    <strong>Enfoque:</strong> construir una base sólida y desarrollar
+                                    hábitos de estudio y resolución de problemas.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- PRÁCTICAS PERSONALES -->
+                    <div class="col-md-4">
+
+                        <article class="card experience-card h-100">
+
+                            <div class="card-body text-center p-4">
+
+                                <i class="fas fa-code fa-3x text-primary mb-3 d-block" aria-hidden="true"></i>
+
+                                <h3 class="h5 fw-bold">
+                                    Prácticas personales y académicas
+                                </h3>
+
+                                <h4 class="h6 text-primary">
+                                    Proyectos de aprendizaje
+                                </h4>
+
+                                <p class="experience-date">
+                                    En desarrollo continuo
+                                </p>
+
+                                <p class="card-text">
+                                    Realizo ejercicios de creación de páginas, organización
+                                    de contenido, estilos CSS y pequeñas interacciones con
+                                    JavaScript para reforzar lo aprendido.
+                                </p>
+
+                                <p class="small mb-0">
+                                    <strong>Enfoque:</strong> practicar, investigar, recibir
+                                    retroalimentación y mejorar cada proyecto.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <p class="text-center small text-muted mt-4 mb-0">
+                    La descripción de la pasantía es un modelo editable. Ajusta las tareas,
+                    fechas y el área según tu experiencia real.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section
+            id="contacto"
+            class="py-5 bg-light"
+            aria-labelledby="titulo-contacto"
+        >
+
+            <div class="container">
+
+                <h2 id="titulo-contacto" class="section-title text-center mb-3">
+
+                    <i class="fas fa-envelope text-primary me-2" aria-hidden="true"></i>
+                    Contacto
+
+                </h2>
+
+                <p class="text-center section-description mb-5">
+                    ¿Deseas compartir una idea, una recomendación o una oportunidad de aprendizaje?
+                    Puedes escribirme mediante este formulario.
+                </p>
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-8">
+
+                        <form id="contactForm" aria-label="Formulario de contacto">
+
+                            <!-- NOMBRE -->
+                            <div class="mb-3">
+
+                                <label for="nombre" class="form-label fw-bold">
+                                    Nombre completo
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    name="name"
+                                    placeholder="Escribe tu nombre"
+                                    minlength="3"
+                                    maxlength="80"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <div class="invalid-feedback">
+                                    Escribe un nombre de al menos 3 caracteres.
+                                </div>
+
+                            </div>
+
+                            <!-- CORREO ELECTRÓNICO -->
+                            <div class="mb-3">
+
+                                <label for="email" class="form-label fw-bold">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="email"
+                                    name="email"
+                                    placeholder="ejemplo@correo.com"
+                                    maxlength="120"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <div class="invalid-feedback">
+                                    Introduce una dirección de correo válida.
+                                </div>
+
+                            </div>
+
+                            <!-- MENSAJE -->
+                            <div class="mb-3">
+
+                                <label for="mensaje" class="form-label fw-bold">
+                                    Mensaje
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensaje"
+                                    name="message"
+                                    rows="5"
+                                    minlength="10"
+                                    maxlength="1500"
+                                    placeholder="Escribe aquí tu mensaje..."
+                                    required
+                                ></textarea>
+
+                                <div class="invalid-feedback">
+                                    El mensaje debe tener al menos 10 caracteres.
+                                </div>
+
+                            </div>
+
+                            <!-- BOTÓN ENVIAR -->
+                            <button type="submit" class="btn btn-primary w-100 btn-lg">
+
+                                <i class="fas fa-paper-plane me-2" aria-hidden="true"></i>
+                                Enviar mensaje
+
+                            </button>
+
+                            <p class="small text-muted text-center mt-3 mb-0">
+                                Formulario demostrativo: el envío se simula con JavaScript y no transmite
+                                información a un servidor.
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <!-- REDES SOCIALES -->
+                <div class="row mt-5">
+
+                    <div class="col-12 text-center">
+
+                        <h3 class="h5 fw-bold mb-4">
+                            Conéctate en redes
+                        </h3>
+
+                        <div class="social-links" aria-label="Enlaces a plataformas sociales">
+
+                            <a
+                                href="https://www.linkedin.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn (agrega tu perfil personal)"
+                                title="LinkedIn"
+                            >
+                                <i class="fab fa-linkedin fa-2x text-primary" aria-hidden="true"></i>
+                            </a>
+
+                            <a
+                                href="https://github.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub (agrega tu perfil personal)"
+                                title="GitHub"
+                            >
+                                <i class="fab fa-github fa-2x text-dark" aria-hidden="true"></i>
+                            </a>
+
+                            <a
+                                href="https://twitter.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Twitter (agrega tu perfil personal)"
+                                title="Twitter"
+                            >
+                                <i class="fab fa-twitter fa-2x text-info" aria-hidden="true"></i>
+                            </a>
+
+                            <a
+                                href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram (agrega tu perfil personal)"
+                                title="Instagram"
+                            >
+                                <i class="fab fa-instagram fa-2x text-danger" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                        <p class="small text-muted mt-3 mb-0">
+                            Sustituye estos enlaces generales por las direcciones de tus perfiles personales.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- REPRODUCTOR DE MÚSICA -->
+                <div class="row justify-content-end mt-4">
+
+                    <div class="col-md-7 col-lg-5">
+
+                        <aside class="music-player-card" aria-labelledby="titulo-musica">
+
+                            <div class="music-player-heading">
+
+                                <span class="music-icon" aria-hidden="true">
+                                    <i class="fas fa-headphones"></i>
+                                </span>
+
+                                <div>
+                                    <p class="music-eyebrow mb-1">UN POCO DE MÚSICA</p>
+                                    <h3 id="titulo-musica" class="h5 fw-bold mb-0">
+                                        Mi espacio musical
+                                    </h3>
+                                </div>
+
+                            </div>
+
+                            <p class="music-description">
+                                Música para acompañar tu recorrido por mi portafolio.
+                            </p>
+
+                            <audio
+                                id="portfolioMusic"
+                                class="music-audio"
+                                controls
+                                autoplay
+                                loop
+                                preload="auto"
+                                aria-label="Reproductor de música del portafolio"
+                            >
+                                <source src="audio/mi-musica.mp3" type="audio/mpeg">
+                                Tu navegador no admite la reproducción de audio.
+                            </audio>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer bg-dark text-white py-4">
+
+        <div class="container text-center">
+
+            <p class="mb-2">
+                &copy; 2026 <strong>Samuel Emilio Lara</strong>.
+                Todos los derechos reservados.
+            </p>
+
+            <p class="mb-0">
+                Hecho con dedicación y ganas de aprender
+                <i class="fas fa-heart text-danger" aria-label="amor"></i>
+                usando HTML5, CSS3 y JavaScript.
+            </p>
+
+            <a href="#inicio" class="back-to-top mt-3 d-inline-block">
+
+                <i class="fas fa-arrow-up me-2" aria-hidden="true"></i>
+                Volver al inicio
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- BOOTSTRAP JAVASCRIPT BUNDLE -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"
+    ></script>
+
+</body>
+</html>
